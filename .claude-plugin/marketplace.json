@@ -1,0 +1,20 @@
+{
+  "name": "claude-llmbs",
+  "owner": {
+    "name": "✨ Audrey ✨",
+    "email": "audrey@audreyality.com"
+  },
+  "metadata": {
+    "description": "Some helpful plugins for Claude Code",
+    "version": "0.0.1",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "claude-check-your-work",
+      "source": "./plugins/claude-check-your-work",
+      "description": "Evaluation subagents that help agents self-evaluate their work, apply iterative edits, and label emerging concerns.",
+      "version": "0.1.0"
+    }
+  ]
+}
